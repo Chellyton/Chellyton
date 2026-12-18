@@ -9,10 +9,10 @@ Crio sites e aplicações web do design ao deploy, com foco em desempenho, acess
 
 #### 🔧 Stack
 
-**Linguagens:** TypeScript · JavaScript · Python · SQL
-**Front-end:** React · Next.js · Astro · Tailwind CSS · Three.js
-**Back-end e dados:** Node.js · APIs REST · SQLite · Drizzle ORM · Zod
-**Qualidade e deploy:** Vitest · ESLint · Cloudflare Pages/Workers · Vercel · Git
+- **Linguagens:** TypeScript · JavaScript · Python · SQL
+- **Front-end:** React · Next.js · Astro · Tailwind CSS · Three.js
+- **Back-end e dados:** Node.js · NestJS · Express · APIs REST · PostgreSQL · SQLite · Prisma · Drizzle ORM · Zod
+- **Qualidade e deploy:** Vitest · ESLint · Docker · Cloudflare Pages/Workers · Vercel · Git
 
 ---
 
